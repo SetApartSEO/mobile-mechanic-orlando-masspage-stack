@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://setapartseo.github.io/mobile-mechanic-orlando-masspage-stack/sitemap.xml
